@@ -1,0 +1,213 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2575.6">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; min-height: 14.0px}
+  </style>
+</head>
+<body>
+<p class="p1">&lt;!--</p>
+<p class="p1">TechMindz - Single-file website (index.html)</p>
+<p class="p2"><br></p>
+<p class="p1">How to use:</p>
+<p class="p1">1. Save this file as `index.html` on your computer.</p>
+<p class="p1">2. Preview locally: open it in a browser (double-click or `open index.html`).</p>
+<p class="p1">3. To host on GitHub Pages:</p>
+<p class="p1"><span class="Apple-converted-space">   </span>- Create a GitHub repo named `techmindz` (or any name).</p>
+<p class="p1"><span class="Apple-converted-space">   </span>- Commit this `index.html` to the repository root on the `main` branch.</p>
+<p class="p1"><span class="Apple-converted-space">   </span>- Go to the repo Settings → Pages → Source → choose `main` branch and `/ (root)` → Save.</p>
+<p class="p1"><span class="Apple-converted-space">   </span>- Visit: https://&lt;your-github-username&gt;.github.io/&lt;repo-name&gt;/<span class="Apple-converted-space">  </span>(example: https://arshitechmindz.github.io/techmindz/)</p>
+<p class="p1">4. To host on Vercel/Netlify: just drag &amp; drop the file or link the repo — both services detect static sites.</p>
+<p class="p2"><br></p>
+<p class="p1">Customize:</p>
+<p class="p1">- Replace logo text and team members in the TEAM section.</p>
+<p class="p1">- Change colors in the CSS variables at the top.</p>
+<p class="p1">- Add your images by saving them to the repo and updating the &lt;img&gt; src attributes.</p>
+<p class="p2"><br></p>
+<p class="p1">--&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;!doctype html&gt;</p>
+<p class="p1">&lt;html lang="en"&gt;</p>
+<p class="p1">&lt;head&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;meta charset="utf-8"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;meta name="viewport" content="width=device-width, initial-scale=1"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;title&gt;TechMindz — RGUKT Basar&lt;/title&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;meta name="description" content="TechMindz — A student tech team from RGUKT Basar. We build, hack, learn."&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;style&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>:root{</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--bg:#0f1724; /* deep navy */</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--card:#0b1220;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--accent:#00d4ff; /* cyan */</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--muted:#94a3b8;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--glass: rgba(255,255,255,0.04);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--maxw:1100px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--radius:14px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--ff:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>*{box-sizing:border-box}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>html,body{height:100%}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>body{</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin:0; font-family:var(--ff); background:linear-gradient(180deg,#071022 0%, #07122b 60%); color:#e6eef8; -webkit-font-smoothing:antialiased;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>line-height:1.5; display:flex; justify-content:center; padding:40px 18px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.wrap{width:100%; max-width:var(--maxw)}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>header{display:flex; align-items:center; justify-content:space-between; gap:20px}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.brand{display:flex; align-items:center; gap:12px}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.logo{width:52px; height:52px; border-radius:12px; background:linear-gradient(135deg,var(--accent), #7b61ff); display:flex; align-items:center; justify-content:center; font-weight:700; color:#02111a}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>h1{margin:0; font-size:24px}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>p.lead{margin:6px 0 0; color:var(--muted); font-size:14px}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.hero{display:grid; grid-template-columns:1fr 380px; gap:28px; align-items:center; margin-top:28px}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.card{background:var(--card); border-radius:var(--radius); padding:26px; box-shadow:0 6px 20px rgba(2,6,23,0.6);}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.cta-row{display:flex; gap:12px; margin-top:18px}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.btn{background:linear-gradient(90deg,var(--accent), #7b61ff); color:#02111a; padding:12px 16px; border-radius:10px; text-decoration:none; font-weight:600}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.btn.ghost{background:transparent; color:var(--accent); border:1px solid rgba(255,255,255,0.06)}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.features{display:grid; grid-template-columns:repeat(3,1fr); gap:12px; margin-top:16px}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.feature{background:var(--glass); padding:12px; border-radius:10px; color:var(--muted); font-size:13px}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.team-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:12px; margin-top:12px}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.member{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01)); padding:14px; border-radius:12px; text-align:center}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.avatar{width:72px; height:72px; border-radius:12px; display:inline-block; margin-bottom:8px; background:linear-gradient(135deg,#ffd166,#ef476f)}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.muted{color:var(--muted)}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.projects{margin-top:18px; display:grid; gap:12px}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.project{background:var(--glass); padding:12px; border-radius:10px}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>footer{margin-top:28px; color:var(--muted); font-size:13px; display:flex; justify-content:space-between; align-items:center}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>/* Responsive */</p>
+<p class="p1"><span class="Apple-converted-space">    </span>@media (max-width:900px){</p>
+<p class="p1"><span class="Apple-converted-space">      </span>.hero{grid-template-columns:1fr;}</p>
+<p class="p1"><span class="Apple-converted-space">      </span>.team-grid{grid-template-columns:repeat(2,1fr)}</p>
+<p class="p1"><span class="Apple-converted-space">      </span>.features{grid-template-columns:repeat(2,1fr)}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>@media (max-width:560px){</p>
+<p class="p1"><span class="Apple-converted-space">      </span>body{padding:20px}</p>
+<p class="p1"><span class="Apple-converted-space">      </span>.team-grid{grid-template-columns:1fr}</p>
+<p class="p1"><span class="Apple-converted-space">      </span>.features{grid-template-columns:1fr}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/style&gt;</p>
+<p class="p1">&lt;/head&gt;</p>
+<p class="p1">&lt;body&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="wrap"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;header&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="brand"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="logo"&gt;TM&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;h1&gt;TechMindz&lt;/h1&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;p class="lead"&gt;RGUKT Basar — Hackathons · Projects · Learning&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;nav&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;a class="btn" href="#join"&gt;Join&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/nav&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/header&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;section class="hero"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="card"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;h2&gt;We build, we hack, we learn.&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p class="muted"&gt;TechMindz is a student technology team from RGUKT Basar. We take part in hackathons, build projects, and help beginners learn development &amp; AI.&lt;/p&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="cta-row"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;a class="btn" href="#projects"&gt;Our Projects&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;a class="btn ghost" href="#team"&gt;Meet the Team&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="features" aria-hidden&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="feature"&gt;&lt;strong&gt;Hackathons&lt;/strong&gt;&lt;div class="muted"&gt;Preparation &amp; mentorship&lt;/div&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="feature"&gt;&lt;strong&gt;Workshops&lt;/strong&gt;&lt;div class="muted"&gt;Web, ML, DevOps&lt;/div&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="feature"&gt;&lt;strong&gt;Open Source&lt;/strong&gt;&lt;div class="muted"&gt;Contribute &amp; learn&lt;/div&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="projects"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="project"&gt;&lt;strong&gt;Campus Food App&lt;/strong&gt; — Night-time snack ordering for students. (Idea &amp; prototype)&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="project"&gt;&lt;strong&gt;Nalam's Choice&lt;/strong&gt; — Packaged snack store platform &amp; inventory.&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;aside class="card"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;h3 style="margin-top:0"&gt;Quick Info&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p class="muted"&gt;Founded by students of RGUKT Basar. Focused on practical learning and competitions.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div style="margin-top:12px"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;strong&gt;Contact&lt;/strong&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="muted"&gt;techmindz@rgukt.example&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div style="margin-top:12px"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;strong&gt;Join Us&lt;/strong&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="muted"&gt;Click below to send an email and join the team.&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div style="margin-top:10px"&gt;&lt;a class="btn" href="mailto:techmindz@rgukt.example?subject=Joining%20TechMindz"&gt;Email to Join&lt;/a&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/aside&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;section id="team"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;h3 style="margin-top:22px"&gt;Team&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;p class="muted"&gt;Core members and contributors.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="team-grid"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="member"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="avatar"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div style="font-weight:700"&gt;Nalam Harshith&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="muted"&gt;Leader · AI&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="member"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="avatar" style="background:linear-gradient(135deg,#7b61ff,#00d4ff)"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div style="font-weight:700"&gt;Srikar&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="muted"&gt;Frontend&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="member"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="avatar" style="background:linear-gradient(135deg,#ffd166,#ef476f)"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div style="font-weight:700"&gt;Karunakar&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="muted"&gt;Backend&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="member"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="avatar" style="background:linear-gradient(135deg,#06d6a0,#118ab2)"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div style="font-weight:700"&gt;Aditya&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="muted"&gt;Mobile&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="member"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="avatar" style="background:linear-gradient(135deg,#8338ec,#3a86ff)"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div style="font-weight:700"&gt;Kalyan&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="muted"&gt;DevOps&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="member"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="avatar" style="background:linear-gradient(135deg,#ffafcc,#ff8fab)"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div style="font-weight:700"&gt;Dinesh&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="muted"&gt;Designer&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;section id="projects"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;h3 style="margin-top:22px"&gt;Featured Projects&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="project"&gt; &lt;strong&gt;AyurCare&lt;/strong&gt; — Nearby Ayurvedic doctors &amp; product listings (prototype).&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="project"&gt; &lt;strong&gt;LateNight Bites&lt;/strong&gt; — Campus food ordering (UI + backend PoC).&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;section id="join" class="card" style="margin-top:18px"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;h3&gt;Get Involved&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;p class="muted"&gt;Want to join TechMindz? Send a short email explaining your skills and projects.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;p&gt;&lt;a class="btn" href="mailto:techmindz@rgukt.example?subject=I%20want%20to%20join%20TechMindz"&gt;Email to Join&lt;/a&gt;&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;p class="muted"&gt;Or follow these repo links after deployment to GitHub.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;footer&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div&gt;© TechMindz — RGUKT Basar&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="muted"&gt;Built with ❤️ · Startups · Hackathons&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/footer&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p1">&lt;/body&gt;</p>
+<p class="p1">&lt;/html&gt;</p>
+</body>
+</html>
